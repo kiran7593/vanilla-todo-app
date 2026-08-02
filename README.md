@@ -26,4 +26,4 @@ A responsive Todo List application built with HTML, CSS, and JavaScript.
 
 ## Live Demo
 
-https://github.com/kiran7593/vanilla-todo-app
+https://kiran7593.github.io/vanilla-todo-app/
