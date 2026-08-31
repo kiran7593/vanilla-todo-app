@@ -22,7 +22,7 @@ A responsive Todo List application built with HTML, CSS, and JavaScript.
 
 ## Screenshot
 
-![Todo List App Screenshot](images/todo-screenshot.png)
+![Todo List App Screenshot](./images/todo-screenshot.png)
 
 ## Live Demo
 
